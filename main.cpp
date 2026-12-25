@@ -2,7 +2,7 @@
 #include <cmath>
 #include <Windows.h>
 using namespace std;
-
+//
 // исходные данные: месяцы и прибыль
 double t[4] = { 0, 1, 2, 3 };
 double P[4] = { -10, 5, 12, 11 };
